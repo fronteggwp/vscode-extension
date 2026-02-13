@@ -6,6 +6,10 @@
   "description": "Manage DocFX documentation structure (TOC and Markdown)",
   "version": "0.0.4",
   "license": "SEE LICENSE IN LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fronteggwp/vscode-extension.git"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -175,8 +179,8 @@
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
-    "package:vsix": "npx @vscode/vsce package --allow-missing-repository --no-rewrite-relative-links",
-    "publish:vsce": "npx @vscode/vsce publish --allow-missing-repository --no-rewrite-relative-links"
+    "package:vsix": "npx @vscode/vsce package",
+    "publish:vsce": "npx @vscode/vsce publish"
   },
   "devDependencies": {
     "@types/vscode": "^1.80.0",
